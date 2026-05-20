@@ -1,0 +1,104 @@
+[
+  {
+    "id": "POL-MSK-101",
+    "title": "Lumbar Spine MRI Medical Necessity Policy",
+    "type": "medical_policy",
+    "specialty": "musculoskeletal",
+    "effectiveDate": "2025-01-01",
+    "source": "Synthetic Medical Policy Manual",
+    "sections": [
+      {
+        "heading": "Coverage Criteria",
+        "text": "Lumbar spine MRI may be medically necessary when the member has persistent low back pain with radiculopathy for at least six weeks and documentation shows failure of conservative treatment such as physical therapy, activity modification, and non-opioid medication. MRI may also be appropriate sooner when red flag symptoms are documented, including progressive neurologic deficit, suspected infection, malignancy, cauda equina syndrome, or major trauma."
+      },
+      {
+        "heading": "Required Documentation",
+        "text": "The request should include duration of symptoms, neurologic exam findings, previous imaging when available, conservative treatment history, medication trials, and the clinical reason MRI results would change management. If red flag symptoms are present, the reviewer should verify that the submitted notes clearly describe the urgent clinical concern."
+      },
+      {
+        "heading": "Exclusions",
+        "text": "Routine MRI is not considered medically necessary for uncomplicated acute low back pain without neurologic findings or red flag symptoms. Repeat imaging is not supported when a recent MRI already explains the clinical condition and there has been no meaningful change in symptoms."
+      }
+    ]
+  },
+  {
+    "id": "POL-CARD-220",
+    "title": "Echocardiogram Prior Authorization Policy",
+    "type": "medical_policy",
+    "specialty": "cardiology",
+    "effectiveDate": "2025-03-15",
+    "source": "Synthetic Medical Policy Manual",
+    "sections": [
+      {
+        "heading": "Coverage Criteria",
+        "text": "Transthoracic echocardiogram may be medically necessary for new or worsening heart failure symptoms, suspected valvular disease, abnormal cardiac exam, new murmur, cardiomyopathy evaluation, pulmonary hypertension assessment, or clinically significant change in cardiac status. The request should connect symptoms or exam findings to the expected diagnostic value of the study."
+      },
+      {
+        "heading": "Required Documentation",
+        "text": "Documentation should include relevant symptoms, exam findings, prior cardiac testing, electrocardiogram results if available, and the specific clinical question. For repeat echocardiogram requests, the record should show a change in symptoms, treatment, or clinical status since the prior study."
+      },
+      {
+        "heading": "Exclusions",
+        "text": "Routine surveillance echocardiogram is not supported when the member is clinically stable and recent imaging is available. Screening requests without symptoms, abnormal findings, or a defined cardiac diagnosis require additional review."
+      }
+    ]
+  },
+  {
+    "id": "POL-ENDO-330",
+    "title": "Continuous Glucose Monitor Coverage Policy",
+    "type": "medical_policy",
+    "specialty": "endocrinology",
+    "effectiveDate": "2025-02-01",
+    "source": "Synthetic Medical Policy Manual",
+    "sections": [
+      {
+        "heading": "Coverage Criteria",
+        "text": "A continuous glucose monitor may be medically necessary for a member with insulin-treated diabetes who requires frequent insulin adjustment, has documented hypoglycemia unawareness, recurrent hypoglycemia, wide glycemic variability, pregnancy with diabetes, or difficulty achieving safe control with standard glucose monitoring."
+      },
+      {
+        "heading": "Required Documentation",
+        "text": "The request should include diabetes type, current insulin regimen, recent glucose logs or A1c, hypoglycemia history, provider plan for CGM use, and evidence that the member or caregiver can use the device safely. Renewal requests should include use history and clinical benefit."
+      },
+      {
+        "heading": "Exclusions",
+        "text": "CGM is not supported when the request does not document insulin use, glucose monitoring need, or a clinical reason the device is expected to improve management. Requests for convenience alone require additional clinical justification."
+      }
+    ]
+  },
+  {
+    "id": "CASE-PA-8842",
+    "title": "Synthetic Prior Authorization Case: Lumbar MRI",
+    "type": "prior_authorization_case",
+    "specialty": "musculoskeletal",
+    "effectiveDate": "2026-04-10",
+    "source": "Synthetic Prior Authorization System",
+    "sections": [
+      {
+        "heading": "Case Summary",
+        "text": "Member is a 46-year-old adult with low back pain radiating to the left leg for eight weeks. The provider submitted clinic notes describing numbness in the left foot and positive straight leg raise. Conservative care included six weeks of physical therapy, home exercises, NSAID trial, and activity modification with limited improvement."
+      },
+      {
+        "heading": "Submitted Documents",
+        "text": "The request includes office visit notes, physical therapy discharge summary, medication list, and lumbar x-ray report. No bowel or bladder dysfunction is documented. Provider states MRI is needed to evaluate suspected disc herniation and guide possible referral to spine specialist."
+      }
+    ]
+  },
+  {
+    "id": "CASE-PA-9011",
+    "title": "Synthetic Prior Authorization Case: Echocardiogram",
+    "type": "prior_authorization_case",
+    "specialty": "cardiology",
+    "effectiveDate": "2026-04-14",
+    "source": "Synthetic Prior Authorization System",
+    "sections": [
+      {
+        "heading": "Case Summary",
+        "text": "Member reports new shortness of breath with exertion and ankle swelling over the past month. Clinic note documents a new systolic murmur and abnormal electrocardiogram. Provider requests transthoracic echocardiogram to evaluate possible valvular disease and heart failure."
+      },
+      {
+        "heading": "Submitted Documents",
+        "text": "The request includes primary care notes, vitals, medication list, and electrocardiogram interpretation. No recent echocardiogram is available in the submitted record."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "molina-rag-demo",
+  "version": "1.0.0",
+  "description": "Synthetic Molina-style clinical RAG demo for prior authorization review.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "keywords": [
+    "rag",
+    "healthcare",
+    "prior-authorization",
+    "demo"
+  ],
+  "license": "MIT"
+}

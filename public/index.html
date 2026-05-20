@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Molina Clinical RAG Demo</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <aside class="rail" aria-label="Demo status">
+          <div>
+            <p class="eyebrow">Synthetic demo</p>
+            <h1>Clinical RAG Reviewer</h1>
+            <p class="lede">Prior authorization support using policy retrieval, grounded summaries, citations, audit flags, and human review.</p>
+          </div>
+
+          <div class="status-grid">
+            <div>
+              <span>PHI</span>
+              <strong>Redacted</strong>
+            </div>
+            <div>
+              <span>Decision</span>
+              <strong>Reviewer</strong>
+            </div>
+            <div>
+              <span>Sources</span>
+              <strong id="source-count">Loading</strong>
+            </div>
+          </div>
+
+          <div class="pipeline">
+            <span>Ingest</span>
+            <span>OCR</span>
+            <span>Chunk</span>
+            <span>Retrieve</span>
+            <span>Summarize</span>
+            <span>Audit</span>
+          </div>
+        </aside>
+
+        <section class="review-panel">
+          <form id="query-form" class="query-card">
+            <div class="form-row">
+              <label for="specialty">Specialty</label>
+              <select id="specialty" name="specialty">
+                <option value="all">All</option>
+                <option value="musculoskeletal">Musculoskeletal</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="endocrinology">Endocrinology</option>
+              </select>
+            </div>
+
+            <label for="query">Reviewer question</label>
+            <textarea id="query" name="query" rows="5">Does the synthetic lumbar MRI prior authorization case meet medical necessity based on policy criteria?</textarea>
+
+            <div class="button-row">
+              <button type="submit">Run retrieval</button>
+              <button type="button" id="sample-cardio" class="secondary">Cardiology sample</button>
+            </div>
+          </form>
+
+          <section id="results" class="results" aria-live="polite">
+            <div class="empty-state">
+              <strong>Ready for review</strong>
+              <span>Submit a question to retrieve approved sources and generate a grounded summary.</span>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

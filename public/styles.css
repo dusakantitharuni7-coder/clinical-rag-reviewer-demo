@@ -1,0 +1,308 @@
+:root {
+  --ink: #172026;
+  --muted: #62707a;
+  --line: #d9e1e6;
+  --panel: #ffffff;
+  --wash: #f3f7f5;
+  --green: #176b5b;
+  --teal: #0b7f8f;
+  --gold: #a86513;
+  --blue: #2457a6;
+  --danger: #9a3412;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--wash);
+  font-family: Inter, Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.rail,
+.query-card,
+.summary-card,
+.source-card,
+.audit-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.rail {
+  min-height: calc(100vh - 48px);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.05;
+}
+
+.lede {
+  margin: 16px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.status-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.status-grid div {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfdfc;
+}
+
+.status-grid span,
+label,
+.meta {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-grid strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 18px;
+}
+
+.pipeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pipeline span {
+  padding: 10px 12px;
+  border-left: 3px solid var(--teal);
+  background: #eef9f8;
+  border-radius: 4px;
+  font-weight: 700;
+  color: #123b42;
+}
+
+.review-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.query-card {
+  padding: 22px;
+}
+
+.form-row {
+  max-width: 280px;
+  margin-bottom: 16px;
+}
+
+label {
+  margin-bottom: 8px;
+}
+
+textarea,
+select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+textarea {
+  min-height: 138px;
+  padding: 14px;
+  resize: vertical;
+  line-height: 1.45;
+}
+
+select {
+  height: 40px;
+  padding: 0 12px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 6px;
+  padding: 0 16px;
+  background: var(--green);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e8eef2;
+  color: var(--ink);
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.results {
+  display: grid;
+  gap: 14px;
+}
+
+.empty-state,
+.summary-card,
+.audit-card {
+  padding: 22px;
+}
+
+.empty-state {
+  border: 1px dashed #b7c5cc;
+  border-radius: 8px;
+  color: var(--muted);
+  display: grid;
+  gap: 6px;
+}
+
+.empty-state strong {
+  color: var(--ink);
+}
+
+.summary-card h2,
+.sources h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.summary-card ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.55;
+}
+
+.summary-card li + li {
+  margin-top: 10px;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 7px 10px;
+  background: #edf6f4;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.badge.warn {
+  background: #fff4e5;
+  color: var(--gold);
+}
+
+.sources {
+  display: grid;
+  gap: 10px;
+}
+
+.source-card {
+  padding: 16px;
+}
+
+.source-card header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.source-card h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.score {
+  color: var(--blue);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.source-card p {
+  margin: 8px 0 0;
+  color: #33434c;
+  line-height: 1.5;
+}
+
+.audit-card {
+  display: grid;
+  gap: 10px;
+  border-left: 4px solid var(--gold);
+}
+
+.audit-card strong {
+  color: var(--danger);
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .rail {
+    min-height: auto;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
